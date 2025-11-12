@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A cityscape with multiple red map pins.",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgITvKGMODOxV6dlvdlQMvcRnRhMUP4Rahr2j9PyQKyew1iNIdWkYEwj-9Dyq6YpxhoUSwrnDTX4T3izsfU4ZpUex_PBLitfrktZnOROQ89KABSyFX3U1jwInqkf_vOCUTW7REn6N4SIprAsYRktBxgE8qjztIDIVc5FIDDBHOMcoZzorGtmwZHE5qdgxWJ/s320/location-symbol-with-landscape-background.jpg",
+      "imageHint": "location symbol landscape"
+    },
+    {
+      "id": "2",
+      "description": "A close-up of a QR code on a digital screen, ready to be scanned.",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4VlS4j-T2u88A1A3X-CHv0hBLeA6lO63r3S-G_qA7q-2kY9Z6l8e5j4c3b2a1a0987654321fedcba987654321/s1600/qr_code_on_phone_screen.jpg",
+      "imageHint": "qr code scan"
+    },
+    {
+      "id": "3",
+      "description": "A delivery driver handing a package to a customer.",
+      "imageUrl": "https://picsum.photos/seed/3/600/400",
+      "imageHint": "delivery package"
+    },
+    {
+      "id": "4",
+      "description": "A backpacker looking at a map in a scenic mountain landscape.",
+      "imageUrl": "https://picsum.photos/seed/4/600/400",
+      "imageHint": "traveler map"
+    },
+    {
+      "id": "5",
+      "description": "A detailed step-by-step visual guide on a map.",
+      "imageUrl": "https://picsum.photos/seed/5/600/400",
+      "imageHint": "guide map"
+    },
+    {
+      "id": "6",
+      "description": "A person holding an Android phone with a map application open.",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQzMVVbHiA1FinrnCb_5ppSFhImvhUHYGyG9Kd2DcZhnO1iWxW3ffvH2jgJHZJyCXPlZ2VQ7BeXqLZFaitzDy2DxXIH3yYgFMvHVBa7AMdV_42bItXxRTLmzk68aK5RszEh0W7wCPVistSM9b3iLSyJxxvRKWZ2NCaswXlcZwwvPduiCzmSBYyM2r5TI3q/s3000/4511068.jpg",
+      "imageHint": "android map"
+    },
+    {
+      "id": "7",
+      "description": "A phone screen showing a map location being shared via messaging app.",
+      "imageUrl": "https://picsum.photos/seed/7/600/400",
+      "imageHint": "sharing location"
+    }
+  ]
+}
