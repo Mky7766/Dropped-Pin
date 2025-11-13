@@ -3,7 +3,8 @@ import { MetadataRoute } from 'next';
 
 const baseUrl = 'https://droppedpin.xyz';
 
-const dynamicRoutes = [
+// List of all blog post slugs
+const blogPostSlugs = [
   'how-to-drop-a-pin',
   'how-to-drop-a-pin-on-google-maps',
   'how-to-drop-a-pin-on-android-hindi',
@@ -34,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/blog`,
       lastModified: new Date(),
       changeFrequency: 'daily',
-      priority: 0.8,
+      priority: 0.9,
     },
     {
       url: `${baseUrl}/about`,
@@ -62,10 +63,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const blogPostRoutes: MetadataRoute.Sitemap = dynamicRoutes.map((slug) => ({
+  const blogPostRoutes: MetadataRoute.Sitemap = blogPostSlugs.map((slug) => ({
     url: `${baseUrl}/blog/${slug}`,
     lastModified: new Date(),
-    changeFrequency: 'daily',
+    changeFrequency: 'weekly',
     priority: 0.7,
   }));
 
